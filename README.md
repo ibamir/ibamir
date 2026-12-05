@@ -35,9 +35,9 @@
 
 ### 03 / CAPABILITIES
 
-> * **Frontend & State:** <kbd>Next.js</kbd> <kbd>TypeScript</kbd> <kbd>Tailwind CSS</kbd> <kbd>shadcn/ui</kbd> <kbd>Zustand</kbd>
-> * **Backend & Data:** <kbd>Node.js</kbd> <kbd>Convex</kbd> <kbd>Clerk</kbd>
-> * **AI & Payments:** <kbd>AI SDK</kbd> <kbd>Anthropic API</kbd> <kbd>Gemini API</kbd> <kbd>Polar</kbd> <kbd>Stripe</kbd>
+> * **Frontend & State:** <kbd>Next.js</kbd> <kbd>React</kbd> <kbd>TypeScript</kbd> <kbd>Tailwind CSS</kbd> <kbd>shadcn/ui</kbd> <kbd>Zustand</kbd>
+> * **Backend & Data:** <kbd>PostgreSQL</kbd> <kbd>Prisma</kbd> <kbd>Neon</kbd> <kbd>Convex</kbd> <kbd>Node.js</kbd>
+> * **AI, Auth & Payments:** <kbd>Vercel AI SDK</kbd> <kbd>Clerk</kbd> <kbd>Polar</kbd>
 
 <br/>
 <hr/>
